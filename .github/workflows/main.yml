@@ -1,0 +1,11 @@
+name: My Workflow
+
+on: push
+
+jobs:
+  MyJob:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Print message
+        run: echo "Hello World"
